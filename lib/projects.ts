@@ -49,4 +49,24 @@ export const projects: IProject[] = [
         techStack: ["Next.js", "Fetch API", "Tanstack Query", "Tailwind"],
         link: "https://www.cardii.net",
     },
+    {
+        slug: "floe",
+        title: "Floe (open source)",
+        images: ["/images/projects/floe-home.png", "/images/projects/floe-about.png", "/images/projects/floe3.png", "/images/projects/floe4.png"],
+        description:
+            "An open-source, encrypted peer-to-peer file transfer tool for the browser, desktop and command line. Files go directly from one device to another over an encrypted WebRTC connection, with no accounts, no uploads and nothing stored on a server. " +
+            "Received files are verified against their size and SHA-256 hash, and the web app, Windows desktop app and CLI all share one protocol, so any of them can send to any other, even across different networks.",
+        techStack: ["Next.js", "TypeScript", "WebRTC", "Go"],
+        link: "https://floe.one",
+    },
+    {
+        slug: "opentodo",
+        title: "OpenTodo (open source)",
+        images: ["/images/projects/opentodo1.png", "/images/projects/opentodo2.png", "/images/projects/opentodo3.png", "/images/projects/opentodo4.png"],
+        description:
+            "An open-source, local-first task manager you can host yourself. Every device keeps a full copy of your tasks, so the app is fast and works offline, syncing changes when a connection returns. " +
+            "Users can capture tasks in plain language, plan their day on a calendar, track focus time, organise work on boards and share projects with family or teams, all from a single self-hosted server.",
+        techStack: ["React", "TypeScript", "Tailwind", "Go", "SQLite"],
+        link: "https://open-todo.app",
+    },
 ]
