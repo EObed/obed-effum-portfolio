@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { ArrowUpRight, Download } from "lucide-react"
-import AsciiMeadow from "@/components/AsciiMeadow"
+import AsciiTypingEditor from "@/components/AsciiTypingEditor"
 import { BufferTab } from "@/components/editor/Buffer"
 import LineGutter from "@/components/editor/LineGutter"
 import { sectionFiles } from "@/lib/editor"
@@ -20,10 +20,10 @@ const Hero = () => {
             <BufferTab file={sectionFiles.readme.name} lang={sectionFiles.readme.lang} />
 
             <div className="relative flex flex-1 flex-col overflow-hidden">
-                <AsciiMeadow className="absolute inset-0" />
+                <AsciiTypingEditor className="absolute inset-0" />
                 <LineGutter />
 
-                <div className="relative px-4 pb-[min(45svh,24rem)] pt-12 sm:pl-16 sm:pr-8 md:pt-20 lg:pl-20">
+                <div data-hero-text className="relative px-4 pb-[min(45svh,24rem)] pt-12 sm:pl-16 sm:pr-8 md:pt-20 lg:pl-20">
                     <p className="text-sm text-subtext0">
                         <span className="text-green">❯</span> whoami
                     </p>
@@ -89,7 +89,7 @@ const Hero = () => {
                     aria-hidden="true"
                     className="pointer-events-none absolute right-4 top-4 hidden text-xs text-overlay2 [@media(hover:hover)]:block sm:right-8"
                 >
-                    ~ wander through the meadow ~
+                    ~ hover a line to read it ~
                 </p>
             </div>
         </section>
