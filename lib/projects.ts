@@ -2,6 +2,16 @@ import type IProject from "@/types/IProject"
 
 export const projects: IProject[] = [
     {
+        slug: "quickdraw",
+        title: "QuickDraw",
+        images: ["/images/projects/quickdraw1.png", "/images/projects/quickdraw2.png", "/images/projects/quickdraw3.png", "/images/projects/quickdraw4.png"],
+        description:
+            "A real-time multiplayer trivia game where 2 to 12 players join a room by code or QR code and the first correct answer wins each question. Ties are settled in a shootout, and the host can play along or run the game on a big screen. " +
+            "The server decides every answer, score and timer, handles each room's actions in order to prevent race conditions, and picks live games back up after a restart.",
+        techStack: ["Next.js", "TypeScript", "Tailwind", "Node.js", "Express", "Socket.io", "PostgreSQL", "Prisma"],
+        link: "https://quickdraw-trivia.vercel.app",
+    },
+    {
         slug: "trendipay-api-portal",
         title: "TrendiPay API Portal",
         images: ["/images/projects/portal1.png", "/images/projects/portal2.png", "/images/projects/portal3.png", "/images/projects/portal4.png"],
